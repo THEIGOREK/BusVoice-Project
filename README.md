@@ -204,26 +204,26 @@ BusVoice PROJECT — бесплатный проект, который разв�
 
 <div align="center">
   <a href="https://github.com/THEIGOREK">
-    <img src="https://github.com/THEIGOREK.png?size=160" alt="Аватар автора IGOREK" width="112" style="border-radius:50%">
+    <img src="https://github.com/THEIGOREK.png?size=160" alt="Аватар автора IGOREK" width="112">
   </a>
   <h3>IGOREK — автор BusVoice PROJECT</h3>
-  <p>Есть вопросы, предложения или возникли проблемы при работе с программой?<br>Напишите мне на электронную почту — постараюсь помочь!</p>
-  **[✉️ НАПИСАТЬ АВТОРУ](mailto:IMr-Igorek@yandex.ru?subject=BusVoice%20PROJECT)**
+  <p>Есть вопросы, предложения или возникли проблемы при работе с программой?<br>
+  Напишите мне — постараюсь помочь!</p>
+  <p>
+    <a href="mailto:IMr-Igorek@yandex.ru?subject=BusVoice%20PROJECT">
+      <img src="https://img.shields.io/badge/Написать_автору-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Написать автору">
+    </a>
+  </p>
+  <p>
+    <a href="https://t.me/the_ig0rek"><img src="https://img.shields.io/badge/Telegram-168bd2?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+    <a href="https://www.youtube.com/@THEIGOREK"><img src="https://img.shields.io/badge/YouTube-e52549?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+    <a href="https://vk.ru/the_igorek"><img src="https://img.shields.io/badge/VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK"></a>
+  </p>
+  <p><sub>Электронная почта: <a href="mailto:IMr-Igorek@yandex.ru">IMr-Igorek@yandex.ru</a></sub></p>
 </div>
 
-<p align="center">
-  <a href="https://t.me/the_ig0rek">
-    <img src="https://img.shields.io/badge/%F0%9F%8E%84_Telegram-168bd2?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-  </a>
-  <a href="https://www.youtube.com/@THEIGOREK">
-    <img src="https://img.shields.io/badge/%E2%AD%90_YouTube-e52549?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  </a>
-  <a href="https://vk.ru/the_igorek">
-    <img src="https://img.shields.io/badge/%E2%9D%84_VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
-  </a>
-</p>
-
-📣 Подписывайтесь на обновления, смотрите видео, задавайте вопросы и следите за развитием проекта! Буду рад вашим отзывам и предложениям. 💬
+<p align="center">📣 Подписывайтесь на обновления, смотрите видео и следите за развитием проекта!<br>
+Буду рад вашим отзывам и предложениям. 💬</p>
 
 ---
 
