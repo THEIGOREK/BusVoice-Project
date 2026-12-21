@@ -25,7 +25,7 @@
 
 🗣️ Нейроголос · 🔊 озвучка прямо из игры · 🗺️ свои маршруты и MP3 · 🎨 сезонное оформление · 🔄 обновления в один клик
 
-<sub>📌 Текущая версия: **v0.5.1** · 💻 Windows 10 / 11</sub>
+<sub>📌 Текущая версия: **v0.8.1** · 💻 Windows 10 / 11</sub>
 
 [⬇️ Скачать последнюю версию](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Сообщить об ошибке](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
@@ -40,7 +40,7 @@
 ✨ Программа создана для тех, кто хочет сделать поездки в openOMSI более реалистичными — с голосовым сопровождением, собственными маршрутами и приятным оформлением.
 
 <p align="center">
-  <img src="screen_home.jpg" alt="Главное окно BusVoice PROJECT — анимированное изображение" width="92%">
+  <img src="screen_home.jpg" alt="Главное окно BusVoice PROJECT" width="92%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_features.svg" width="100%" alt="Возможности — анимированный заголовок"></h2>
@@ -56,7 +56,7 @@
 - 🌍 **Три языка интерфейса.** Русский, украинский и английский.
 
 <p align="center">
-  <img src="themes.jpg" alt="Темы оформления BusVoice PROJECT — анимированное изображение" width="96%">
+  <img src="themes.jpg" alt="Темы оформления BusVoice PROJECT" width="96%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_download.svg" width="100%" alt="Как скачать и запустить — анимированный заголовок"></h2>
@@ -76,7 +76,7 @@
 4. 🎧 Начните поездку: программа сама будет объявлять текущую и следующую остановки.
 
 <p align="center">
-  <img src="screen_auto.jpg" alt="Раздел автоматического объявления остановок — анимированное изображение" width="90%">
+  <img src="screen_auto.jpg" alt="Раздел автоматического объявления остановок" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_routes.svg" width="100%" alt="Свои маршруты и озвучка — анимированный заголовок"></h2>
@@ -84,7 +84,7 @@
 В разделе **«Маршруты»** можно создать карту и маршрут, добавить остановки и назначить им собственные MP3-файлы. 🎵 Перетащите аудиофайлы в окно программы — она подберёт их по названию. Если своей записи нет, остановку озвучит выбранный голос. 🗣️
 
 <p align="center">
-  <img src="screen_routes.jpg" alt="Редактор маршрутов — анимированное изображение" width="90%">
+  <img src="screen_routes.jpg" alt="Редактор маршрутов" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_voice.svg" width="100%" alt="Голос и настройки — анимированный заголовок"></h2>
@@ -92,7 +92,7 @@
 В настройках можно выбрать язык и голос озвучивания, отрегулировать звук и поведение программы. ⚙️ Нейроголос Microsoft требует подключения к интернету при первой генерации новой фразы; готовые фразы сохраняются для дальнейшего использования. 💾
 
 <p align="center">
-  <img src="screen_settings.jpg" alt="Настройки BusVoice PROJECT — анимированное изображение" width="90%">
+  <img src="screen_settings.jpg" alt="Настройки BusVoice PROJECT" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_updates.svg" width="100%" alt="Обновления программы — анимированный заголовок"></h2>
@@ -100,7 +100,7 @@
 Когда доступна новая версия, на кнопке **«Обновить»** появляется красная точка. 🔴 Откройте раздел обновления и нажмите соответствующую кнопку — программа загрузит обновление и перезапустится. 🚀
 
 <p align="center">
-  <img src="screen_update.jpg" alt="Раздел обновления программы — анимированное изображение" width="90%">
+  <img src="screen_update.jpg" alt="Раздел обновления программы" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_appearance.svg" width="100%" alt="Оформление — анимированный заголовок"></h2>
@@ -187,7 +187,7 @@ BusVoice PROJECT — бесплатный проект, который разв�
 </p>
 
 <p align="center">
-  <img src="screen_home.jpg" alt="Анимированная иллюстрация BusVoice PROJECT" width="90%">
+  <img src="screen_home.jpg" alt="Главное окно BusVoice PROJECT" width="90%">
 </p>
 
 📣 Подписывайтесь на обновления, смотрите видео, задавайте вопросы и следите за развитием проекта! Буду рад вашим отзывам и предложениям. 💬
