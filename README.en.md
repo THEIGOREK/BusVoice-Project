@@ -35,7 +35,7 @@
 <h2 align="center"><img src="assets/readme/en/heading_about.svg" width="100%" alt="About BusVoice PROJECT"></h2>
 **BusVoice PROJECT** is a free application for automatic stop announcements in **openOMSI**. 🚌 It receives data directly from the game: when the bus approaches a stop, the app announces its name; after departure, it announces the next stop. A separate phrase is played at the terminus. 🔊
 
-<p align="center"><img src="screen_home.jpg" alt="BusVoice PROJECT main window" width="92%"></p>
+<p align="center"><img src="screen_routes.jpg" alt="BusVoice PROJECT main window" width="92%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_features.svg" width="100%" alt="Features"></h2>
 - 🚌 **Automatic in-game announcements** based on openOMSI telemetry.
@@ -92,10 +92,10 @@ When a new version is available, a red dot appears on the **Update** button. �
 
 <p align="center"><img src="screen_update.jpg" alt="Updates" width="90%"></p>
 
-<h2 align="center"><img src="assets/readme/en/heading_appearance.svg" width="100%" alt="Appearance"></h2>
-Choose a seasonal, standard or festive theme. ❄️ The festive theme includes decorative lights and snowfall; a readability mode is also available.
-
-<p align="center"><img src="screen_appearance.jpg" alt="Appearance" width="48%"> <img src="screen_holiday.jpg" alt="Festive theme" width="48%"></p>
+<h2 align="center"><img src="assets/readme/en/heading_appearance.svg" width="100%" alt="Interface and hotkeys"></h2>
+The **v0.8.1** release includes dedicated interface and hotkey settings. You can adjust window behavior and assign convenient keyboard shortcuts. ⚙️
+<p align="center"><img src="screen_settings_interface.jpg" alt="Interface settings in BusVoice PROJECT v0.8.1" width="90%"></p>
+<p align="center"><img src="screen_hotkeys.jpg" alt="BusVoice PROJECT hotkeys v0.8.1" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_faq.svg" width="100%" alt="Frequently asked questions"></h2>
 <p align="center"><img src="screen_auto.jpg" alt="Automatic announcements" width="88%"></p>
@@ -141,8 +141,6 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 <!-- TRAFFIC_STATS_END -->
 
 <h2 align="center"><img src="assets/readme/en/heading_support.svg" width="100%" alt="Support the developer"></h2>
-<p align="center"><img src="screen_donate.jpg" alt="Support development" width="88%"></p>
-
 BusVoice PROJECT is a free, independently developed project. 🛠️ If you find it useful, you can support its continued development. Every contribution helps! ❤️
 
 - 💲 [Support via DonateX](https://donatex.gg/donate/theigorek)
@@ -163,7 +161,7 @@ BusVoice PROJECT is a free, independently developed project. 🛠️ If you find
     <img src="https://img.shields.io/badge/%E2%9D%84_VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
   </a>
 </p>
-<p align="center"><img src="screen_home.jpg" alt="BusVoice PROJECT" width="90%"></p>
+<p align="center"><img src="screen_routes.jpg" alt="BusVoice PROJECT" width="90%"></p>
 
 📣 Follow updates, watch videos, ask questions and keep up with the project!
 
