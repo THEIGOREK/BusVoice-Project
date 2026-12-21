@@ -56,7 +56,11 @@
 - 🌍 **Три языка интерфейса.** Русский, украинский и английский.
 
 <p align="center">
-  <img src="themes.jpg" alt="Темы оформления BusVoice PROJECT" width="96%">
+  <img src="screen_announcements.jpg" alt="Настройки объявлений BusVoice PROJECT" width="49%">
+  <img src="screen_passengers.jpg" alt="Озвучка пассажиров" width="49%">
+</p>
+<p align="center">
+  <img src="screen_music.jpg" alt="Музыкальный раздел BusVoice PROJECT" width="96%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_download.svg" width="100%" alt="Как скачать и запустить — анимированный заголовок"></h2>
@@ -92,7 +96,28 @@
 В настройках можно выбрать язык и голос озвучивания, отрегулировать звук и поведение программы. ⚙️ Нейроголос Microsoft требует подключения к интернету при первой генерации новой фразы; готовые фразы сохраняются для дальнейшего использования. 💾
 
 <p align="center">
-  <img src="screen_settings.jpg" alt="Настройки BusVoice PROJECT" width="90%">
+  <img src="screen_settings.jpg" alt="Настройки звука BusVoice PROJECT" width="90%">
+</p>
+<p align="center">
+  <img src="screen_settings_announcements.jpg" alt="Настройки объявлений и маршрута" width="90%">
+</p>
+<p align="center">
+  <img src="screen_settings_speakers.jpg" alt="Настройки звука динамиков" width="90%">
+</p>
+<p align="center">
+  <img src="screen_settings_interface.jpg" alt="Настройки интерфейса" width="90%">
+</p>
+<p align="center">
+  <img src="screen_hotkeys.jpg" alt="Горячие клавиши" width="90%">
+</p>
+<p align="center">
+  <img src="screen_hotkeys_more.jpg" alt="Дополнительные горячие клавиши" width="90%">
+</p>
+<p align="center">
+  <img src="screen_weather.jpg" alt="Раздел погоды" width="90%">
+</p>
+<p align="center">
+  <img src="screen_language.jpg" alt="Выбор языка интерфейса" width="60%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_updates.svg" width="100%" alt="Обновления программы — анимированный заголовок"></h2>
