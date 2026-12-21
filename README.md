@@ -200,10 +200,18 @@ BusVoice PROJECT — бесплатный проект, который разв�
   <img src="Screenshot_1.png" alt="Окно поддержки автора BusVoice PROJECT" width="88%">
 </p>
 
-<h2 align="center"><img src="assets/readme/heading_contact.svg" width="100%" alt="Связь — анимированный заголовок"></h2>
-<p align="center">
-  <img src="logo_256.png" alt="Логотип BusVoice PROJECT" width="112">
-</p>
+<h2 align="center"><img src="assets/readme/heading_contact.svg" width="100%" alt="Связь с автором — анимированный заголовок"></h2>
+
+<div align="center">
+  <a href="https://github.com/THEIGOREK">
+    <img src="https://github.com/THEIGOREK.png?size=160" alt="Аватар автора IGOREK" width="112" style="border-radius:50%">
+  </a>
+  <h3>IGOREK — автор BusVoice PROJECT</h3>
+  <p>Есть вопросы, предложения или возникли проблемы при работе с программой?<br>Напишите мне на электронную почту — постараюсь помочь!</p>
+  <a href="mailto:IMr-Igorek@yandex.ru?subject=BusVoice%20PROJECT">
+    <img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_%D0%9D%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C_%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D1%83-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Написать автору">
+  </a>
+</div>
 
 <p align="center">
   <a href="https://t.me/the_ig0rek">
