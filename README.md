@@ -40,7 +40,7 @@
 ✨ Программа создана для тех, кто хочет сделать поездки в openOMSI более реалистичными — с голосовым сопровождением, собственными маршрутами и приятным оформлением.
 
 <p align="center">
-  <img src="screen_home.jpg" alt="Главное окно BusVoice PROJECT" width="92%">
+  <img src="screen_routes.jpg" alt="Раздел маршрутов BusVoice PROJECT v0.8.1" width="92%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_features.svg" width="100%" alt="Возможности — анимированный заголовок"></h2>
@@ -128,13 +128,15 @@
   <img src="screen_update.jpg" alt="Раздел обновления программы" width="90%">
 </p>
 
-<h2 align="center"><img src="assets/readme/heading_appearance.svg" width="100%" alt="Оформление — анимированный заголовок"></h2>
+<h2 align="center"><img src="assets/readme/heading_appearance.svg" width="100%" alt="Интерфейс и горячие клавиши"></h2>
 
-Выбирайте сезонное, стандартное или праздничное оформление. ❄️ В праздничной теме используются декоративные огни и снегопад; также доступен режим для лучшей читаемости. ✨
+В версии **v0.8.1** доступны отдельные настройки интерфейса и горячих клавиш. Можно настроить поведение окна и назначить удобные сочетания клавиш. ⚙️
 
 <p align="center">
-  <img src="screen_appearance.jpg" alt="Выбор оформления — анимированное изображение" width="48%">
-  <img src="screen_holiday.jpg" alt="Праздничное оформление — анимированное изображение" width="48%">
+  <img src="screen_settings_interface.jpg" alt="Настройки интерфейса BusVoice PROJECT v0.8.1" width="90%">
+</p>
+<p align="center">
+  <img src="screen_hotkeys.jpg" alt="Горячие клавиши BusVoice PROJECT v0.8.1" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_faq.svg" width="100%" alt="Частые вопросы — анимированный заголовок"></h2>
@@ -189,10 +191,6 @@
 
 <h2 align="center"><img src="assets/readme/heading_support.svg" width="100%" alt="Поддержать автора — анимированный заголовок"></h2>
 
-<p align="center">
-  <img src="screen_donate.jpg" alt="Поддержка разработки BusVoice PROJECT — анимированное изображение" width="88%">
-</p>
-
 BusVoice PROJECT — бесплатный проект, который развивается самостоятельно. 🛠️ Если программа вам понравилась и оказалась полезной, вы можете поддержать дальнейшую разработку. Любая поддержка помогает уделять проекту больше времени! ❤️
 
 - 💲 [Поддержать через DonateX](https://donatex.gg/donate/theigorek)
@@ -213,10 +211,6 @@ BusVoice PROJECT — бесплатный проект, который разв�
   <a href="https://vk.ru/the_igorek">
     <img src="https://img.shields.io/badge/%E2%9D%84_VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
   </a>
-</p>
-
-<p align="center">
-  <img src="screen_home.jpg" alt="Главное окно BusVoice PROJECT" width="90%">
 </p>
 
 📣 Подписывайтесь на обновления, смотрите видео, задавайте вопросы и следите за развитием проекта! Буду рад вашим отзывам и предложениям. 💬
