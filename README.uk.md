@@ -35,7 +35,7 @@
 <h2 align="center"><img src="assets/readme/uk/heading_about.svg" width="100%" alt="Про BusVoice PROJECT"></h2>
 **BusVoice PROJECT** — безкоштовна програма для автоматичного оголошення зупинок в **openOMSI**. 🚌 Вона отримує дані безпосередньо з гри: коли автобус під'їжджає до зупинки, програма оголошує її назву, а після відправлення повідомляє наступну зупинку. На кінцевій звучить окрема фраза. 🔊
 
-<p align="center"><img src="screen_home.jpg" alt="Головне вікно BusVoice PROJECT" width="92%"></p>
+<p align="center"><img src="screen_routes.jpg" alt="Головне вікно BusVoice PROJECT" width="92%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_features.svg" width="100%" alt="Можливості"></h2>
 - 🚌 **Автоматичні оголошення з гри** на основі телеметрії openOMSI.
@@ -92,10 +92,10 @@
 
 <p align="center"><img src="screen_update.jpg" alt="Оновлення програми" width="90%"></p>
 
-<h2 align="center"><img src="assets/readme/uk/heading_appearance.svg" width="100%" alt="Оформлення"></h2>
-Обирайте сезонне, стандартне або святкове оформлення. ❄️ У святковій темі є декоративні вогники та снігопад; також доступний режим для кращої читабельності.
-
-<p align="center"><img src="screen_appearance.jpg" alt="Вибір оформлення" width="48%"> <img src="screen_holiday.jpg" alt="Святкова тема" width="48%"></p>
+<h2 align="center"><img src="assets/readme/uk/heading_appearance.svg" width="100%" alt="Інтерфейс і гарячі клавіші"></h2>
+У версії **v0.8.1** є окремі налаштування інтерфейсу та гарячих клавіш. Можна налаштувати поведінку вікна й призначити зручні комбінації клавіш. ⚙️
+<p align="center"><img src="screen_settings_interface.jpg" alt="Налаштування інтерфейсу BusVoice PROJECT v0.8.1" width="90%"></p>
+<p align="center"><img src="screen_hotkeys.jpg" alt="Гарячі клавіші BusVoice PROJECT v0.8.1" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_faq.svg" width="100%" alt="Поширені запитання"></h2>
 <p align="center"><img src="screen_auto.jpg" alt="Автоматичні оголошення" width="88%"></p>
@@ -141,8 +141,6 @@
 <!-- TRAFFIC_STATS_END -->
 
 <h2 align="center"><img src="assets/readme/uk/heading_support.svg" width="100%" alt="Підтримати автора"></h2>
-<p align="center"><img src="screen_donate.jpg" alt="Підтримка розробки" width="88%"></p>
-
 BusVoice PROJECT — безкоштовний проєкт, який розвивається самостійно. 🛠️ Якщо програма вам корисна, ви можете підтримати її подальшу розробку. Будь-яка підтримка допомагає! ❤️
 
 - 💲 [Підтримати через DonateX](https://donatex.gg/donate/theigorek)
@@ -163,7 +161,7 @@ BusVoice PROJECT — безкоштовний проєкт, який розви�
     <img src="https://img.shields.io/badge/%E2%9D%84_VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
   </a>
 </p>
-<p align="center"><img src="screen_home.jpg" alt="BusVoice PROJECT" width="90%"></p>
+<p align="center"><img src="screen_routes.jpg" alt="BusVoice PROJECT" width="90%"></p>
 
 📣 Підписуйтеся на оновлення, дивіться відео, ставте запитання та стежте за розвитком проєкту!
 
