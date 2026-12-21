@@ -209,18 +209,19 @@ BusVoice PROJECT — бесплатный проект, который разв�
   <h3>IGOREK — автор BusVoice PROJECT</h3>
   <p>Есть вопросы, предложения или возникли проблемы при работе с программой?<br>
   Напишите мне — постараюсь помочь!</p>
-  <p>
-    <a href="mailto:IMr-Igorek@yandex.ru?subject=BusVoice%20PROJECT">
-      <img src="https://img.shields.io/badge/Написать_автору-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Написать автору">
-    </a>
-  </p>
-  <p>
-    <a href="https://t.me/the_ig0rek"><img src="https://img.shields.io/badge/Telegram-168bd2?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-    <a href="https://www.youtube.com/@THEIGOREK"><img src="https://img.shields.io/badge/YouTube-e52549?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-    <a href="https://vk.ru/the_igorek"><img src="https://img.shields.io/badge/VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK"></a>
-  </p>
-  <p><sub>Электронная почта: <a href="mailto:IMr-Igorek@yandex.ru">IMr-Igorek@yandex.ru</a></sub></p>
 </div>
+
+<p align="center">
+  <a href="mailto:IMr-Igorek@yandex.ru?subject=BusVoice%20PROJECT"><strong>✉️ НАПИСАТЬ АВТОРУ</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://t.me/the_ig0rek">📨 Telegram</a> ·
+  <a href="https://www.youtube.com/@THEIGOREK">▶️ YouTube</a> ·
+  <a href="https://vk.ru/the_igorek">🔵 VK</a>
+</p>
+
+<p align="center"><sub>Электронная почта: <a href="mailto:IMr-Igorek@yandex.ru">IMr-Igorek@yandex.ru</a></sub></p>
 
 <p align="center">📣 Подписывайтесь на обновления, смотрите видео и следите за развитием проекта!<br>
 Буду рад вашим отзывам и предложениям. 💬</p>
