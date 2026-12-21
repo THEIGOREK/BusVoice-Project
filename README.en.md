@@ -26,7 +26,7 @@
 
 🗣️ Neural voices · 🔊 in-game announcements · 🗺️ custom routes and MP3 · 🎨 seasonal themes · 🔄 one-click updates
 
-<sub>📌 Current version: **v0.5.1** · 💻 Windows 10 / 11</sub>
+<sub>📌 Current version: **v0.8.1** · 💻 Windows 10 / 11</sub>
 
 [⬇️ Download the latest version](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Report a bug](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
@@ -48,7 +48,7 @@
 - 🔄 **One-click updates** with update notifications and guided installation.
 - 🌍 **Three interface languages:** Russian, Ukrainian and English.
 
-<p align="center"><img src="themes.jpg" alt="Themes" width="96%"></p>
+<p align="center"><img src="themes.jpg" alt="BusVoice PROJECT themes" width="96%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_download.svg" width="100%" alt="Download and launch"></h2>
 1. Open the [latest release](https://github.com/THEIGOREK/BusVoice-Project/releases/latest).
