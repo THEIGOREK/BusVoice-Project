@@ -107,7 +107,7 @@ def scan(asset, release):
     if total < 1:
         raise RuntimeError("VirusTotal returned no engine statistics for " + name)
     return {
-        "tag": TAG,
+        "tag": release["tag_name"],
         "version": TAG.lstrip("v"),
         "name": name,
         "size": size,
