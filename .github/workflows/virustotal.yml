@@ -27,8 +27,10 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout public repository
+      - name: Checkout release tag
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name || github.ref_name }}
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -52,4 +54,8 @@ jobs:
           git add README.md README.en.md README.uk.md docs/VIRUSTOTAL.md
           if git diff --cached --quiet; then echo 'No VirusTotal table changes.'; exit 0; fi
           git commit -m "Update VirusTotal scan results for ${{ github.event.release.tag_name || inputs.tag || 'all releases' }}"
-          git push
+          if [ "${GITHUB_EVENT_NAME}" = "release" ]; then
+            git push origin HEAD:main
+          else
+            git push origin HEAD:${GITHUB_REF_NAME}
+          fi
