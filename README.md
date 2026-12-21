@@ -208,9 +208,7 @@ BusVoice PROJECT — бесплатный проект, который разв�
   </a>
   <h3>IGOREK — автор BusVoice PROJECT</h3>
   <p>Есть вопросы, предложения или возникли проблемы при работе с программой?<br>Напишите мне на электронную почту — постараюсь помочь!</p>
-  <a href="mailto:IMr-Igorek@yandex.ru?subject=BusVoice%20PROJECT">
-    <img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_%D0%9D%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C_%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D1%83-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Написать автору">
-  </a>
+  **[✉️ НАПИСАТЬ АВТОРУ](mailto:IMr-Igorek@yandex.ru?subject=BusVoice%20PROJECT)**
 </div>
 
 <p align="center">
