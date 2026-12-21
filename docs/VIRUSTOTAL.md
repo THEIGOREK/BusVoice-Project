@@ -7,9 +7,13 @@
 <!-- VT_REPORT_START -->
 | Релиз | Файл | Результат VirusTotal | Проверено | SHA-256 |
 |---|---|---:|---|---|
-| [v0.6.0](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.6.0) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.6.0/BusVoiceProject.exe) | 🔴 **3 + 0** (3/73) · [Отчёт](https://www.virustotal.com/gui/file/f1618a5803c7265018ffc8f37032f5dcdd7c767815fef777bd6a07babe94d3bd) | 2026-12-14 13:28 UTC | [f1618a5803c7265018…](https://www.virustotal.com/gui/file/f1618a5803c7265018ffc8f37032f5dcdd7c767815fef777bd6a07babe94d3bd) |
-| [v0.5.2](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.2) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.2/BusVoiceProject.exe) | 🔴 **2 + 0** (2/73) · [Отчёт](https://www.virustotal.com/gui/file/71719786bbc16a0bc414c6acfa1aea60c397d989995b368ae97af2c062f948b8) | 2026-12-14 13:28 UTC | [71719786bbc16a0bc4…](https://www.virustotal.com/gui/file/71719786bbc16a0bc414c6acfa1aea60c397d989995b368ae97af2c062f948b8) |
-| [v0.5.1](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.1) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.1/BusVoiceProject.exe) | 🔴 **3 + 0** (3/73) · [Отчёт](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) | 2026-12-14 13:28 UTC | [e713cedbb983b58c20…](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) |
+| [v0.8.0](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.8.0) | [SHA256SUMS.txt](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.8.0/SHA256SUMS.txt) | 🟢 **0 + 0** (0/73) · [Отчёт](https://www.virustotal.com/gui/file/c3af21f02e3dad0445e65dc8db3594aa155efca7a8e410a20fc0aa08d01caa12) | 2026-12-21 04:27 UTC | [c3af21f02e3dad0445…](https://www.virustotal.com/gui/file/c3af21f02e3dad0445e65dc8db3594aa155efca7a8e410a20fc0aa08d01caa12) |
+| [v0.8.0](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.8.0) | [BusVoice_PROJECT_v0.8.0.zip](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.8.0/BusVoice_PROJECT_v0.8.0.zip) | 🔴 **1 + 0** (1/73) · [Отчёт](https://www.virustotal.com/gui/file/e154de8e831070fe89ca8d927f5811fcee6746c62e1ce8e73790061bbb2cdeca) | 2026-12-21 04:27 UTC | [e154de8e831070fe89…](https://www.virustotal.com/gui/file/e154de8e831070fe89ca8d927f5811fcee6746c62e1ce8e73790061bbb2cdeca) |
+| [v0.8.0](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.8.0) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.8.0/BusVoiceProject.exe) | 🔴 **3 + 0** (3/73) · [Отчёт](https://www.virustotal.com/gui/file/5360150cf9504090aa5301b49fb4e2b460105d1d793c06d3d3e7d25404d4cf68) | 2026-12-21 04:27 UTC | [5360150cf9504090aa…](https://www.virustotal.com/gui/file/5360150cf9504090aa5301b49fb4e2b460105d1d793c06d3d3e7d25404d4cf68) |
+| [v0.7.1](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.7.1) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.7.1/BusVoiceProject.exe) | 🔴 **2 + 0** (2/73) · [Отчёт](https://www.virustotal.com/gui/file/60a896fe8286a6fb2931825284d6b8f3a4fe6d61744d453efd1e1b8dbbdcb95e) | 2026-12-21 04:27 UTC | [60a896fe8286a6fb29…](https://www.virustotal.com/gui/file/60a896fe8286a6fb2931825284d6b8f3a4fe6d61744d453efd1e1b8dbbdcb95e) |
+| [v0.6.0](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.6.0) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.6.0/BusVoiceProject.exe) | 🔴 **2 + 0** (2/73) · [Отчёт](https://www.virustotal.com/gui/file/f1618a5803c7265018ffc8f37032f5dcdd7c767815fef777bd6a07babe94d3bd) | 2026-12-21 04:27 UTC | [f1618a5803c7265018…](https://www.virustotal.com/gui/file/f1618a5803c7265018ffc8f37032f5dcdd7c767815fef777bd6a07babe94d3bd) |
+| [v0.5.2](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.2) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.2/BusVoiceProject.exe) | 🔴 **2 + 0** (2/73) · [Отчёт](https://www.virustotal.com/gui/file/71719786bbc16a0bc414c6acfa1aea60c397d989995b368ae97af2c062f948b8) | 2026-12-21 04:27 UTC | [71719786bbc16a0bc4…](https://www.virustotal.com/gui/file/71719786bbc16a0bc414c6acfa1aea60c397d989995b368ae97af2c062f948b8) |
+| [v0.5.1](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.1) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.1/BusVoiceProject.exe) | 🔴 **2 + 0** (2/73) · [Отчёт](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) | 2026-12-21 04:27 UTC | [e713cedbb983b58c20…](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) |
 
 🟢 0 обнаружений · 🟡 Есть подозрительные результаты · 🔴 Есть обнаружения угроз. Результаты антивирусных движков не являются окончательным доказательством заражения; возможны ложные срабатывания.
 
@@ -31,14 +35,70 @@ Workflow [VirusTotal scan](../.github/workflows/virustotal.yml) запускае
 <!-- VT_DATA_START
 [
   {
+    "tag": "v0.8.0",
+    "version": "0.8.0",
+    "name": "BusVoiceProject.exe",
+    "size": 44388923,
+    "malicious": 3,
+    "suspicious": 0,
+    "engines": 73,
+    "checked": "2026-12-21 04:27 UTC",
+    "sha256": "5360150cf9504090aa5301b49fb4e2b460105d1d793c06d3d3e7d25404d4cf68",
+    "release_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.8.0",
+    "asset_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.8.0/BusVoiceProject.exe",
+    "report_url": "https://www.virustotal.com/gui/file/5360150cf9504090aa5301b49fb4e2b460105d1d793c06d3d3e7d25404d4cf68"
+  },
+  {
+    "tag": "v0.8.0",
+    "version": "0.8.0",
+    "name": "BusVoice_PROJECT_v0.8.0.zip",
+    "size": 44021309,
+    "malicious": 1,
+    "suspicious": 0,
+    "engines": 73,
+    "checked": "2026-12-21 04:27 UTC",
+    "sha256": "e154de8e831070fe89ca8d927f5811fcee6746c62e1ce8e73790061bbb2cdeca",
+    "release_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.8.0",
+    "asset_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.8.0/BusVoice_PROJECT_v0.8.0.zip",
+    "report_url": "https://www.virustotal.com/gui/file/e154de8e831070fe89ca8d927f5811fcee6746c62e1ce8e73790061bbb2cdeca"
+  },
+  {
+    "tag": "v0.8.0",
+    "version": "0.8.0",
+    "name": "SHA256SUMS.txt",
+    "size": 87,
+    "malicious": 0,
+    "suspicious": 0,
+    "engines": 73,
+    "checked": "2026-12-21 04:27 UTC",
+    "sha256": "c3af21f02e3dad0445e65dc8db3594aa155efca7a8e410a20fc0aa08d01caa12",
+    "release_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.8.0",
+    "asset_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.8.0/SHA256SUMS.txt",
+    "report_url": "https://www.virustotal.com/gui/file/c3af21f02e3dad0445e65dc8db3594aa155efca7a8e410a20fc0aa08d01caa12"
+  },
+  {
+    "tag": "v0.7.1",
+    "version": "0.7.1",
+    "name": "BusVoiceProject.exe",
+    "size": 43499645,
+    "malicious": 2,
+    "suspicious": 0,
+    "engines": 73,
+    "checked": "2026-12-21 04:27 UTC",
+    "sha256": "60a896fe8286a6fb2931825284d6b8f3a4fe6d61744d453efd1e1b8dbbdcb95e",
+    "release_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.7.1",
+    "asset_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.7.1/BusVoiceProject.exe",
+    "report_url": "https://www.virustotal.com/gui/file/60a896fe8286a6fb2931825284d6b8f3a4fe6d61744d453efd1e1b8dbbdcb95e"
+  },
+  {
     "tag": "v0.6.0",
     "version": "0.6.0",
     "name": "BusVoiceProject.exe",
     "size": 42460631,
-    "malicious": 3,
+    "malicious": 2,
     "suspicious": 0,
     "engines": 73,
-    "checked": "2026-12-14 13:28 UTC",
+    "checked": "2026-12-21 04:27 UTC",
     "sha256": "f1618a5803c7265018ffc8f37032f5dcdd7c767815fef777bd6a07babe94d3bd",
     "release_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.6.0",
     "asset_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.6.0/BusVoiceProject.exe",
@@ -52,7 +112,7 @@ Workflow [VirusTotal scan](../.github/workflows/virustotal.yml) запускае
     "malicious": 2,
     "suspicious": 0,
     "engines": 73,
-    "checked": "2026-12-14 13:28 UTC",
+    "checked": "2026-12-21 04:27 UTC",
     "sha256": "71719786bbc16a0bc414c6acfa1aea60c397d989995b368ae97af2c062f948b8",
     "release_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.2",
     "asset_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.2/BusVoiceProject.exe",
@@ -63,10 +123,10 @@ Workflow [VirusTotal scan](../.github/workflows/virustotal.yml) запускае
     "version": "0.5.1",
     "name": "BusVoiceProject.exe",
     "size": 42427699,
-    "malicious": 3,
+    "malicious": 2,
     "suspicious": 0,
     "engines": 73,
-    "checked": "2026-12-14 13:28 UTC",
+    "checked": "2026-12-21 04:27 UTC",
     "sha256": "e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649",
     "release_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.1",
     "asset_url": "https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.1/BusVoiceProject.exe",
