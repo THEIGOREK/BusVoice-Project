@@ -208,22 +208,27 @@ BusVoice PROJECT — бесплатный проект, который разв�
   </a>
   <h3>IGOREK — автор BusVoice PROJECT</h3>
   <p>Есть вопросы, предложения или возникли проблемы при работе с программой?<br>
-  Напишите мне — постараюсь помочь!</p>
+  Напишите мне на электронную почту — постараюсь помочь!</p>
+  <a href="mailto:IMr-Igorek@yandex.ru?subject=BusVoice%20PROJECT">
+    <img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_%D0%9D%D0%90%D0%9F%D0%98%D0%A1%D0%90%D0%A2%D0%AC_%D0%90%D0%92%D0%A2%D0%9E%D0%A0%D0%A3-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=white" alt="✉️ Написать автору">
+  </a>
 </div>
 
 <p align="center">
-  <a href="mailto:IMr-Igorek@yandex.ru?subject=BusVoice%20PROJECT"><strong>✉️ НАПИСАТЬ АВТОРУ</strong></a>
-</p>
-
-<p align="center">
-  <a href="https://t.me/the_ig0rek">📨 Telegram</a> ·
-  <a href="https://www.youtube.com/@THEIGOREK">▶️ YouTube</a> ·
-  <a href="https://vk.ru/the_igorek">🔵 VK</a>
+  <a href="https://t.me/the_ig0rek">
+    <img src="https://img.shields.io/badge/%F0%9F%8E%84_Telegram-168bd2?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+  <a href="https://www.youtube.com/@THEIGOREK">
+    <img src="https://img.shields.io/badge/%E2%AD%90_YouTube-e52549?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+  <a href="https://vk.ru/the_igorek">
+    <img src="https://img.shields.io/badge/%E2%9D%84_VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
+  </a>
 </p>
 
 <p align="center"><sub>Электронная почта: <a href="mailto:IMr-Igorek@yandex.ru">IMr-Igorek@yandex.ru</a></sub></p>
 
-<p align="center">📣 Подписывайтесь на обновления, смотрите видео и следите за развитием проекта!<br>
+<p align="center">📣 Подписывайтесь на обновления, смотрите видео, задавайте вопросы и следите за развитием проекта!<br>
 Буду рад вашим отзывам и предложениям. 💬</p>
 
 ---
