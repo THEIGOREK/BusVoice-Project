@@ -48,7 +48,11 @@
 - 🔄 **Оновлення в один клік** із повідомленням про нові версії.
 - 🌍 **Три мови інтерфейсу:** українська, англійська та російська.
 
-<p align="center"><img src="themes.jpg" alt="Теми оформлення" width="96%"></p>
+<p align="center">
+  <img src="screen_announcements.jpg" alt="Налаштування оголошень" width="49%">
+  <img src="screen_passengers.jpg" alt="Озвучення пасажирів" width="49%">
+</p>
+<p align="center"><img src="screen_music.jpg" alt="Музичний розділ" width="96%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_download.svg" width="100%" alt="Завантаження та запуск"></h2>
 1. Відкрийте сторінку [останнього релізу](https://github.com/THEIGOREK/BusVoice-Project/releases/latest).
@@ -74,7 +78,14 @@
 <h2 align="center"><img src="assets/readme/uk/heading_voice.svg" width="100%" alt="Голос і налаштування"></h2>
 Вибирайте мову й голос озвучення, налаштовуйте звук і поведінку програми. ⚙️ Для першої генерації нової фрази нейроголосом Microsoft потрібен інтернет; готові фрази зберігаються для подальшого використання.
 
-<p align="center"><img src="screen_settings.jpg" alt="Налаштування" width="90%"></p>
+<p align="center"><img src="screen_settings.jpg" alt="Налаштування звуку" width="90%"></p>
+<p align="center"><img src="screen_settings_announcements.jpg" alt="Налаштування оголошень і маршруту" width="90%"></p>
+<p align="center"><img src="screen_settings_speakers.jpg" alt="Налаштування звуку динаміків" width="90%"></p>
+<p align="center"><img src="screen_settings_interface.jpg" alt="Налаштування інтерфейсу" width="90%"></p>
+<p align="center"><img src="screen_hotkeys.jpg" alt="Гарячі клавіші" width="90%"></p>
+<p align="center"><img src="screen_hotkeys_more.jpg" alt="Додаткові гарячі клавіші" width="90%"></p>
+<p align="center"><img src="screen_weather.jpg" alt="Розділ погоди" width="90%"></p>
+<p align="center"><img src="screen_language.jpg" alt="Вибір мови інтерфейсу" width="60%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_updates.svg" width="100%" alt="Оновлення програми"></h2>
 Коли доступна нова версія, на кнопці **«Оновити»** з'являється червона крапка. 🔴 Відкрийте розділ оновлення та натисніть кнопку — програма завантажить оновлення й перезапуститься.
