@@ -55,8 +55,12 @@ jobs:
           if git diff --cached --quiet; then echo 'No VirusTotal table changes.'; exit 0; fi
           git commit -m "Update VirusTotal scan results for ${{ github.event.release.tag_name || inputs.tag || 'all releases' }}"
           if [ "${GITHUB_EVENT_NAME}" = "release" ]; then
-            git pull --rebase origin main
-          git push origin HEAD:main
+            git fetch origin main
+            git checkout -B main origin/main
+            git cherry-pick "${GITHUB_SHA}" --no-commit || true
+            git add README.md README.en.md README.uk.md docs/VIRUSTOTAL.md
+            git diff --cached --quiet || git commit -m "Update VirusTotal scan results"
+            git push origin main
           else
             git push origin HEAD:${GITHUB_REF_NAME}
           fi
