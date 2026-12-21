@@ -26,7 +26,7 @@
 
 🗣️ Нейроголоси · 🔊 озвучення безпосередньо в грі · 🗺️ власні маршрути та MP3 · 🎨 сезонне оформлення · 🔄 оновлення в один клік
 
-<sub>📌 Поточна версія: **v0.5.1** · 💻 Windows 10 / 11</sub>
+<sub>📌 Поточна версія: **v0.8.1** · 💻 Windows 10 / 11</sub>
 
 [⬇️ Завантажити останню версію](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Повідомити про помилку](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
