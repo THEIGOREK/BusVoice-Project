@@ -48,7 +48,11 @@
 - 🔄 **One-click updates** with update notifications and guided installation.
 - 🌍 **Three interface languages:** Russian, Ukrainian and English.
 
-<p align="center"><img src="themes.jpg" alt="BusVoice PROJECT themes" width="96%"></p>
+<p align="center">
+  <img src="screen_announcements.jpg" alt="Announcement settings" width="49%">
+  <img src="screen_passengers.jpg" alt="Passenger voice features" width="49%">
+</p>
+<p align="center"><img src="screen_music.jpg" alt="Music section" width="96%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_download.svg" width="100%" alt="Download and launch"></h2>
 1. Open the [latest release](https://github.com/THEIGOREK/BusVoice-Project/releases/latest).
@@ -74,7 +78,14 @@ In **Routes**, create a map and route, add stops and assign your own MP3 files. 
 <h2 align="center"><img src="assets/readme/en/heading_voice.svg" width="100%" alt="Voice and settings"></h2>
 Choose the announcement language and voice, adjust audio and app behavior. ⚙️ Microsoft neural voices need an internet connection to generate a new phrase for the first time; generated phrases are cached for later use.
 
-<p align="center"><img src="screen_settings.jpg" alt="Settings" width="90%"></p>
+<p align="center"><img src="screen_settings.jpg" alt="Sound settings" width="90%"></p>
+<p align="center"><img src="screen_settings_announcements.jpg" alt="Announcement and route settings" width="90%"></p>
+<p align="center"><img src="screen_settings_speakers.jpg" alt="Speaker sound settings" width="90%"></p>
+<p align="center"><img src="screen_settings_interface.jpg" alt="Interface settings" width="90%"></p>
+<p align="center"><img src="screen_hotkeys.jpg" alt="Hotkeys" width="90%"></p>
+<p align="center"><img src="screen_hotkeys_more.jpg" alt="Additional hotkeys" width="90%"></p>
+<p align="center"><img src="screen_weather.jpg" alt="Weather section" width="90%"></p>
+<p align="center"><img src="screen_language.jpg" alt="Interface language selection" width="60%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_updates.svg" width="100%" alt="Program updates"></h2>
 When a new version is available, a red dot appears on the **Update** button. 🔴 Open the update section and press the button — the app downloads the update and restarts.
