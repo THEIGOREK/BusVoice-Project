@@ -1,6 +1,6 @@
 <div align="center">
 
-![BusVoice PROJECT](banner_readme_1280x320.jpg)
+![BusVoice PROJECT](00_cover.png)
 
 # 🚌 BusVoice PROJECT
 
@@ -25,7 +25,7 @@
 
 🗣️ Нейроголос · 🔊 озвучка прямо из игры · 🗺️ свои маршруты и MP3 · 🎨 сезонное оформление · 🔄 обновления в один клик
 
-<sub>📌 Текущая версия: **v0.8.1** · 💻 Windows 10 / 11</sub>
+<sub>📌 Текущая версия: **v0.8.2** · 💻 Windows 10 / 11</sub>
 
 [⬇️ Скачать последнюю версию](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Сообщить об ошибке](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
@@ -40,7 +40,7 @@
 ✨ Программа создана для тех, кто хочет сделать поездки в openOMSI более реалистичными — с голосовым сопровождением, собственными маршрутами и приятным оформлением.
 
 <p align="center">
-  <img src="screen_routes.jpg" alt="Раздел маршрутов BusVoice PROJECT v0.8.1" width="92%">
+  <img src="01_routes.png" alt="Раздел маршрутов BusVoice PROJECT v0.8.2" width="92%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_features.svg" width="100%" alt="Возможности — анимированный заголовок"></h2>
@@ -56,11 +56,11 @@
 - 🌍 **Три языка интерфейса.** Русский, украинский и английский.
 
 <p align="center">
-  <img src="screen_announcements.jpg" alt="Настройки объявлений BusVoice PROJECT" width="49%">
-  <img src="screen_passengers.jpg" alt="Озвучка пассажиров" width="49%">
+  <img src="02_announcements.png" alt="Настройки объявлений BusVoice PROJECT" width="49%">
+  <img src="04_passengers.png" alt="Озвучка пассажиров" width="49%">
 </p>
 <p align="center">
-  <img src="screen_music.jpg" alt="Музыкальный раздел BusVoice PROJECT" width="96%">
+  <img src="05_music.png" alt="Музыкальный раздел BusVoice PROJECT" width="96%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_download.svg" width="100%" alt="Как скачать и запустить — анимированный заголовок"></h2>
@@ -80,7 +80,7 @@
 4. 🎧 Начните поездку: программа сама будет объявлять текущую и следующую остановки.
 
 <p align="center">
-  <img src="screen_auto.jpg" alt="Раздел автоматического объявления остановок" width="90%">
+  <img src="03_auto.png" alt="Раздел автоматического объявления остановок" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_routes.svg" width="100%" alt="Свои маршруты и озвучка — анимированный заголовок"></h2>
@@ -88,7 +88,7 @@
 В разделе **«Маршруты»** можно создать карту и маршрут, добавить остановки и назначить им собственные MP3-файлы. 🎵 Перетащите аудиофайлы в окно программы — она подберёт их по названию. Если своей записи нет, остановку озвучит выбранный голос. 🗣️
 
 <p align="center">
-  <img src="screen_routes.jpg" alt="Редактор маршрутов" width="90%">
+  <img src="01_routes.png" alt="Редактор маршрутов" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_voice.svg" width="100%" alt="Голос и настройки — анимированный заголовок"></h2>
@@ -96,25 +96,25 @@
 В настройках можно выбрать язык и голос озвучивания, отрегулировать звук и поведение программы. ⚙️ Нейроголос Microsoft требует подключения к интернету при первой генерации новой фразы; готовые фразы сохраняются для дальнейшего использования. 💾
 
 <p align="center">
-  <img src="screen_settings.jpg" alt="Настройки звука BusVoice PROJECT" width="90%">
+  <img src="06_settings_sound.png" alt="Настройки звука BusVoice PROJECT" width="90%">
 </p>
 <p align="center">
-  <img src="screen_settings_announcements.jpg" alt="Настройки объявлений и маршрута" width="90%">
+  <img src="02_announcements.png" alt="Настройки объявлений и маршрута" width="90%">
 </p>
 <p align="center">
-  <img src="screen_settings_speakers.jpg" alt="Настройки звука динамиков" width="90%">
+  <img src="06_settings_sound.png" alt="Настройки звука динамиков" width="90%">
 </p>
 <p align="center">
-  <img src="screen_settings_interface.jpg" alt="Настройки интерфейса" width="90%">
+  <img src="07_settings_interface.png" alt="Настройки интерфейса" width="90%">
 </p>
 <p align="center">
-  <img src="screen_hotkeys.jpg" alt="Горячие клавиши" width="90%">
+  <img src="08_hotkeys.png" alt="Горячие клавиши" width="90%">
 </p>
 <p align="center">
-  <img src="screen_hotkeys_more.jpg" alt="Дополнительные горячие клавиши" width="90%">
+  <img src="08_hotkeys.png" alt="Дополнительные горячие клавиши" width="90%">
 </p>
 <p align="center">
-  <img src="screen_weather.jpg" alt="Раздел погоды" width="90%">
+  <img src="09_weather.png" alt="Раздел погоды" width="90%">
 </p>
 <p align="center">
   <img src="screen_language.jpg" alt="Выбор языка интерфейса" width="60%">
@@ -130,19 +130,23 @@
 
 <h2 align="center"><img src="assets/readme/heading_appearance.svg" width="100%" alt="Интерфейс и горячие клавиши"></h2>
 
-В версии **v0.8.1** доступны отдельные настройки интерфейса и горячих клавиш. Можно настроить поведение окна и назначить удобные сочетания клавиш. ⚙️
+В версии **v0.8.2** доступны отдельные настройки интерфейса и горячих клавиш. Можно настроить поведение окна и назначить удобные сочетания клавиш. ⚙️
 
 <p align="center">
-  <img src="screen_settings_interface.jpg" alt="Настройки интерфейса BusVoice PROJECT v0.8.1" width="90%">
+  <img src="07_settings_interface.png" alt="Настройки интерфейса BusVoice PROJECT v0.8.2" width="90%">
 </p>
 <p align="center">
-  <img src="screen_hotkeys.jpg" alt="Горячие клавиши BusVoice PROJECT v0.8.1" width="90%">
+  <img src="08_hotkeys.png" alt="Горячие клавиши BusVoice PROJECT v0.8.2" width="90%">
+</p>
+
+<p align="center">
+  <img src="10_guide.png" alt="Руководство BusVoice PROJECT" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_faq.svg" width="100%" alt="Частые вопросы — анимированный заголовок"></h2>
 
 <p align="center">
-  <img src="screen_auto.jpg" alt="Автоматическое объявление остановок — анимированное изображение" width="88%">
+  <img src="03_auto.png" alt="Автоматическое объявление остановок — анимированное изображение" width="88%">
 </p>
 
 **🔇 Программа не объявляет остановки.**  
