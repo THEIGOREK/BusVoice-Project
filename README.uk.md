@@ -1,6 +1,6 @@
 <div align="center">
 
-![BusVoice PROJECT](banner_readme_1280x320.jpg)
+![BusVoice PROJECT](00_cover.png)
 
 # 🚌 BusVoice PROJECT
 
@@ -26,7 +26,7 @@
 
 🗣️ Нейроголоси · 🔊 озвучення безпосередньо в грі · 🗺️ власні маршрути та MP3 · 🎨 сезонне оформлення · 🔄 оновлення в один клік
 
-<sub>📌 Поточна версія: **v0.8.1** · 💻 Windows 10 / 11</sub>
+<sub>📌 Поточна версія: **v0.8.2** · 💻 Windows 10 / 11</sub>
 
 [⬇️ Завантажити останню версію](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Повідомити про помилку](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
@@ -35,7 +35,7 @@
 <h2 align="center"><img src="assets/readme/uk/heading_about.svg" width="100%" alt="Про BusVoice PROJECT"></h2>
 **BusVoice PROJECT** — безкоштовна програма для автоматичного оголошення зупинок в **openOMSI**. 🚌 Вона отримує дані безпосередньо з гри: коли автобус під'їжджає до зупинки, програма оголошує її назву, а після відправлення повідомляє наступну зупинку. На кінцевій звучить окрема фраза. 🔊
 
-<p align="center"><img src="screen_routes.jpg" alt="Головне вікно BusVoice PROJECT" width="92%"></p>
+<p align="center"><img src="01_routes.png" alt="Головне вікно BusVoice PROJECT" width="92%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_features.svg" width="100%" alt="Можливості"></h2>
 - 🚌 **Автоматичні оголошення з гри** на основі телеметрії openOMSI.
@@ -49,10 +49,10 @@
 - 🌍 **Три мови інтерфейсу:** українська, англійська та російська.
 
 <p align="center">
-  <img src="screen_announcements.jpg" alt="Налаштування оголошень" width="49%">
-  <img src="screen_passengers.jpg" alt="Озвучення пасажирів" width="49%">
+  <img src="02_announcements.png" alt="Налаштування оголошень" width="49%">
+  <img src="04_passengers.png" alt="Озвучення пасажирів" width="49%">
 </p>
-<p align="center"><img src="screen_music.jpg" alt="Музичний розділ" width="96%"></p>
+<p align="center"><img src="05_music.png" alt="Музичний розділ" width="96%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_download.svg" width="100%" alt="Завантаження та запуск"></h2>
 1. Відкрийте сторінку [останнього релізу](https://github.com/THEIGOREK/BusVoice-Project/releases/latest).
@@ -68,23 +68,23 @@
 3. Відкрийте **«Автооголошення»** та ввімкніть автоматичне оголошення зупинок за поточною телеметрією.
 4. Почніть поїздку: програма автоматично оголошуватиме поточну й наступну зупинки.
 
-<p align="center"><img src="screen_auto.jpg" alt="Автоматичне оголошення" width="90%"></p>
+<p align="center"><img src="03_auto.png" alt="Автоматичне оголошення" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_routes.svg" width="100%" alt="Власні маршрути й озвучення"></h2>
 У розділі **«Маршрути»** створюйте карту й маршрут, додавайте зупинки та призначайте їм власні MP3-файли. 🎵 Перетягніть аудіофайли у вікно програми — вони зіставляються за назвою. Якщо запису немає, зупинку озвучить вибраний голос.
 
-<p align="center"><img src="screen_routes.jpg" alt="Редактор маршрутів" width="90%"></p>
+<p align="center"><img src="01_routes.png" alt="Редактор маршрутів" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_voice.svg" width="100%" alt="Голос і налаштування"></h2>
 Вибирайте мову й голос озвучення, налаштовуйте звук і поведінку програми. ⚙️ Для першої генерації нової фрази нейроголосом Microsoft потрібен інтернет; готові фрази зберігаються для подальшого використання.
 
-<p align="center"><img src="screen_settings.jpg" alt="Налаштування звуку" width="90%"></p>
-<p align="center"><img src="screen_settings_announcements.jpg" alt="Налаштування оголошень і маршруту" width="90%"></p>
-<p align="center"><img src="screen_settings_speakers.jpg" alt="Налаштування звуку динаміків" width="90%"></p>
-<p align="center"><img src="screen_settings_interface.jpg" alt="Налаштування інтерфейсу" width="90%"></p>
-<p align="center"><img src="screen_hotkeys.jpg" alt="Гарячі клавіші" width="90%"></p>
-<p align="center"><img src="screen_hotkeys_more.jpg" alt="Додаткові гарячі клавіші" width="90%"></p>
-<p align="center"><img src="screen_weather.jpg" alt="Розділ погоди" width="90%"></p>
+<p align="center"><img src="06_settings_sound.png" alt="Налаштування звуку" width="90%"></p>
+<p align="center"><img src="02_announcements.png" alt="Налаштування оголошень і маршруту" width="90%"></p>
+<p align="center"><img src="06_settings_sound.png" alt="Налаштування звуку динаміків" width="90%"></p>
+<p align="center"><img src="07_settings_interface.png" alt="Налаштування інтерфейсу" width="90%"></p>
+<p align="center"><img src="08_hotkeys.png" alt="Гарячі клавіші" width="90%"></p>
+<p align="center"><img src="08_hotkeys.png" alt="Додаткові гарячі клавіші" width="90%"></p>
+<p align="center"><img src="09_weather.png" alt="Розділ погоди" width="90%"></p>
 <p align="center"><img src="screen_language.jpg" alt="Вибір мови інтерфейсу" width="60%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_updates.svg" width="100%" alt="Оновлення програми"></h2>
@@ -93,12 +93,12 @@
 <p align="center"><img src="screen_update.jpg" alt="Оновлення програми" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_appearance.svg" width="100%" alt="Інтерфейс і гарячі клавіші"></h2>
-У версії **v0.8.1** є окремі налаштування інтерфейсу та гарячих клавіш. Можна налаштувати поведінку вікна й призначити зручні комбінації клавіш. ⚙️
-<p align="center"><img src="screen_settings_interface.jpg" alt="Налаштування інтерфейсу BusVoice PROJECT v0.8.1" width="90%"></p>
-<p align="center"><img src="screen_hotkeys.jpg" alt="Гарячі клавіші BusVoice PROJECT v0.8.1" width="90%"></p>
+У версії **v0.8.2** є окремі налаштування інтерфейсу та гарячих клавіш. Можна налаштувати поведінку вікна й призначити зручні комбінації клавіш. ⚙️
+<p align="center"><img src="07_settings_interface.png" alt="Налаштування інтерфейсу BusVoice PROJECT v0.8.2" width="90%"></p>
+<p align="center"><img src="08_hotkeys.png" alt="Гарячі клавіші BusVoice PROJECT v0.8.2" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/uk/heading_faq.svg" width="100%" alt="Поширені запитання"></h2>
-<p align="center"><img src="screen_auto.jpg" alt="Автоматичні оголошення" width="88%"></p>
+<p align="center"><img src="03_auto.png" alt="Автоматичні оголошення" width="88%"></p>
 
 **🔇 Зупинки не оголошуються.** Переконайтеся, що openOMSI запущена й у грі вибрано рейс. Перевірте зв'язок із грою в розділі **«Автооголошення»**.
 
@@ -169,7 +169,7 @@ BusVoice PROJECT — безкоштовний проєкт, який розви�
     <img src="https://img.shields.io/badge/%E2%9D%84_VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
   </a>
 </p>
-<p align="center"><img src="screen_routes.jpg" alt="BusVoice PROJECT" width="90%"></p>
+<p align="center"><img src="01_routes.png" alt="BusVoice PROJECT" width="90%"></p>
 
 📣 Підписуйтеся на оновлення, дивіться відео, ставте запитання та стежте за розвитком проєкту!
 
