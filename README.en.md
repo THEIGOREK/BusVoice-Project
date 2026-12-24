@@ -1,6 +1,6 @@
 <div align="center">
 
-![BusVoice PROJECT](banner_readme_1280x320.jpg)
+![BusVoice PROJECT](00_cover.png)
 
 # 🚌 BusVoice PROJECT
 
@@ -26,7 +26,7 @@
 
 🗣️ Neural voices · 🔊 in-game announcements · 🗺️ custom routes and MP3 · 🎨 seasonal themes · 🔄 one-click updates
 
-<sub>📌 Current version: **v0.8.1** · 💻 Windows 10 / 11</sub>
+<sub>📌 Current version: **v0.8.2** · 💻 Windows 10 / 11</sub>
 
 [⬇️ Download the latest version](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Report a bug](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
@@ -35,7 +35,7 @@
 <h2 align="center"><img src="assets/readme/en/heading_about.svg" width="100%" alt="About BusVoice PROJECT"></h2>
 **BusVoice PROJECT** is a free application for automatic stop announcements in **openOMSI**. 🚌 It receives data directly from the game: when the bus approaches a stop, the app announces its name; after departure, it announces the next stop. A separate phrase is played at the terminus. 🔊
 
-<p align="center"><img src="screen_routes.jpg" alt="BusVoice PROJECT main window" width="92%"></p>
+<p align="center"><img src="01_routes.png" alt="BusVoice PROJECT main window" width="92%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_features.svg" width="100%" alt="Features"></h2>
 - 🚌 **Automatic in-game announcements** based on openOMSI telemetry.
@@ -49,10 +49,10 @@
 - 🌍 **Three interface languages:** Russian, Ukrainian and English.
 
 <p align="center">
-  <img src="screen_announcements.jpg" alt="Announcement settings" width="49%">
-  <img src="screen_passengers.jpg" alt="Passenger voice features" width="49%">
+  <img src="02_announcements.png" alt="Announcement settings" width="49%">
+  <img src="04_passengers.png" alt="Passenger voice features" width="49%">
 </p>
-<p align="center"><img src="screen_music.jpg" alt="Music section" width="96%"></p>
+<p align="center"><img src="05_music.png" alt="Music section" width="96%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_download.svg" width="100%" alt="Download and launch"></h2>
 1. Open the [latest release](https://github.com/THEIGOREK/BusVoice-Project/releases/latest).
@@ -68,23 +68,23 @@
 3. Open **Auto announcements** and enable automatic stop announcements using live telemetry.
 4. Start your trip: the app announces the current and next stops automatically.
 
-<p align="center"><img src="screen_auto.jpg" alt="Automatic announcements" width="90%"></p>
+<p align="center"><img src="03_auto.png" alt="Automatic announcements" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_routes.svg" width="100%" alt="Custom routes and audio"></h2>
 In **Routes**, create a map and route, add stops and assign your own MP3 files. 🎵 Drag audio files into the app window — they are matched by filename. If you have no recording, the selected voice announces the stop.
 
-<p align="center"><img src="screen_routes.jpg" alt="Route editor" width="90%"></p>
+<p align="center"><img src="01_routes.png" alt="Route editor" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_voice.svg" width="100%" alt="Voice and settings"></h2>
 Choose the announcement language and voice, adjust audio and app behavior. ⚙️ Microsoft neural voices need an internet connection to generate a new phrase for the first time; generated phrases are cached for later use.
 
-<p align="center"><img src="screen_settings.jpg" alt="Sound settings" width="90%"></p>
-<p align="center"><img src="screen_settings_announcements.jpg" alt="Announcement and route settings" width="90%"></p>
-<p align="center"><img src="screen_settings_speakers.jpg" alt="Speaker sound settings" width="90%"></p>
-<p align="center"><img src="screen_settings_interface.jpg" alt="Interface settings" width="90%"></p>
-<p align="center"><img src="screen_hotkeys.jpg" alt="Hotkeys" width="90%"></p>
-<p align="center"><img src="screen_hotkeys_more.jpg" alt="Additional hotkeys" width="90%"></p>
-<p align="center"><img src="screen_weather.jpg" alt="Weather section" width="90%"></p>
+<p align="center"><img src="06_settings_sound.png" alt="Sound settings" width="90%"></p>
+<p align="center"><img src="02_announcements.png" alt="Announcement and route settings" width="90%"></p>
+<p align="center"><img src="06_settings_sound.png" alt="Speaker sound settings" width="90%"></p>
+<p align="center"><img src="07_settings_interface.png" alt="Interface settings" width="90%"></p>
+<p align="center"><img src="08_hotkeys.png" alt="Hotkeys" width="90%"></p>
+<p align="center"><img src="08_hotkeys.png" alt="Additional hotkeys" width="90%"></p>
+<p align="center"><img src="09_weather.png" alt="Weather section" width="90%"></p>
 <p align="center"><img src="screen_language.jpg" alt="Interface language selection" width="60%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_updates.svg" width="100%" alt="Program updates"></h2>
@@ -93,12 +93,12 @@ When a new version is available, a red dot appears on the **Update** button. �
 <p align="center"><img src="screen_update.jpg" alt="Updates" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_appearance.svg" width="100%" alt="Interface and hotkeys"></h2>
-The **v0.8.1** release includes dedicated interface and hotkey settings. You can adjust window behavior and assign convenient keyboard shortcuts. ⚙️
-<p align="center"><img src="screen_settings_interface.jpg" alt="Interface settings in BusVoice PROJECT v0.8.1" width="90%"></p>
-<p align="center"><img src="screen_hotkeys.jpg" alt="BusVoice PROJECT hotkeys v0.8.1" width="90%"></p>
+The **v0.8.2** release includes dedicated interface and hotkey settings. You can adjust window behavior and assign convenient keyboard shortcuts. ⚙️
+<p align="center"><img src="07_settings_interface.png" alt="Interface settings in BusVoice PROJECT v0.8.2" width="90%"></p>
+<p align="center"><img src="08_hotkeys.png" alt="BusVoice PROJECT hotkeys v0.8.2" width="90%"></p>
 
 <h2 align="center"><img src="assets/readme/en/heading_faq.svg" width="100%" alt="Frequently asked questions"></h2>
-<p align="center"><img src="screen_auto.jpg" alt="Automatic announcements" width="88%"></p>
+<p align="center"><img src="03_auto.png" alt="Automatic announcements" width="88%"></p>
 
 **🔇 Stops are not announced.** Make sure openOMSI is running and a trip is selected. Check the game connection in **Auto announcements**.
 
@@ -169,7 +169,7 @@ BusVoice PROJECT is a free, independently developed project. 🛠️ If you find
     <img src="https://img.shields.io/badge/%E2%9D%84_VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
   </a>
 </p>
-<p align="center"><img src="screen_routes.jpg" alt="BusVoice PROJECT" width="90%"></p>
+<p align="center"><img src="01_routes.png" alt="BusVoice PROJECT" width="90%"></p>
 
 📣 Follow updates, watch videos, ask questions and keep up with the project!
 
