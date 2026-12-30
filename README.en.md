@@ -140,11 +140,11 @@ The **v0.8.1** release includes dedicated interface and hotkey settings. You can
 <!-- TRAFFIC_STATS_START -->
 | **Metric** | **Value** | **Period / details** |
 |:---|---:|:---|
-| ⬇️ Total EXE downloads | **186** | All time · v0.9.0: 14 · v0.8.2: 26 · v0.8.1: 21 · v0.8.0: 12 · v0.7.1: 49 · v0.6.0: 42 · v0.5.2: 12 · v0.5.1: 10 |
-| 👀 Repository page views | **535** | Last 14 days · 82 unique visitors |
-| 🔁 Source code clones | **2,127** | Last 14 days · 665 unique cloners |
+| ⬇️ Total EXE downloads | **206** | All time · v0.9.0: 34 · v0.8.2: 26 · v0.8.1: 21 · v0.8.0: 12 · v0.7.1: 49 · v0.6.0: 42 · v0.5.2: 12 · v0.5.1: 10 |
+| 👀 Repository page views | **562** | Last 14 days · 83 unique visitors |
+| 🔁 Source code clones | **528** | Last 14 days · 197 unique cloners |
 
-<sub>Downloads count EXE assets across all published releases. Views are repository page visits; clones are copies of the source code via Git. GitHub data is refreshed daily. Updated: 2026-12-29 15:05 UTC.</sub>
+<sub>Downloads count EXE assets across all published releases. Views are repository page visits; clones are copies of the source code via Git. GitHub data is refreshed daily. Updated: 2026-12-30 14:25 UTC.</sub>
 <!-- TRAFFIC_STATS_END -->
 
 <h2 align="center"><img src="assets/readme/en/heading_support.svg" width="100%" alt="Support the developer"></h2>
